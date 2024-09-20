@@ -12,8 +12,6 @@
 * Copy the folder above to the directory below
 * It should have the structure below 
 
-![image]()
-<img src="https://github.com/user-attachments/assets/b117aaba-5814-4d24-92a3-6aaf8be055b6" alt="drawing" width="800" />
 
 ### Download And Install Gradle
 ### Download And Install Eclipse
