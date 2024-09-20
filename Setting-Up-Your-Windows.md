@@ -1,4 +1,5 @@
 ### Download And Install Java
+
 * Download the Windows 64-bit zip in Chrome by click the link [openJDK](https://jdk.java.net/archive/)
 * Click the link to download directly [openJDK windows 64-bit zip](https://download.java.net/java/GA/jdk22.0.2/c9ecb94cd31b495da20a27d4581645e8/9/GPL/openjdk-22.0.2_windows-x64_bin.zip)
 
@@ -15,7 +16,8 @@
 <img src="https://github.com/user-attachments/assets/f25d2322-6965-4eb7-8e62-e4092caa2a24" alt="drawing" width="800" />
 
 * In the bottom menu search System settings
-* In the pop-up click the `Environment Variables` button
+* In the pop-up click the `Environment Variables...` button
+
 <img src="https://github.com/user-attachments/assets/77434b0a-9e9a-4a97-96e6-ffc7a3fa2fb1" alt="drawing" width="800" />
 
 * Click on the new button on the pop-up dialog
