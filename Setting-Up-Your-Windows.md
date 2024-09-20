@@ -14,6 +14,10 @@
 
 <img src="https://github.com/user-attachments/assets/f25d2322-6965-4eb7-8e62-e4092caa2a24" alt="drawing" width="800" />
 
+* In the bottom menu search System settings
+<img src="https://github.com/user-attachments/assets/77434b0a-9e9a-4a97-96e6-ffc7a3fa2fb1" alt="drawing" width="800" />
+
+
 ### Download And Install Gradle
 ### Download And Install Eclipse
 ### Download And Install Intellij
