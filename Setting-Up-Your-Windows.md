@@ -6,7 +6,7 @@
 <img src="https://github.com/user-attachments/assets/451f572e-6ce4-4995-a43c-6e47dedd6bb7"  style="border:1px outset black;" alt="drawing" width="800" />
 
 * Open the Download folder
-* Right click the download and select Extract All...
+* Right click the Java zip download and select Extract All...
 
 <img src="https://github.com/user-attachments/assets/818cb0a7-e1d9-4380-ae68-8f5784c8fc43" alt="drawing" width="800" />
 
@@ -47,7 +47,7 @@
 <img src="https://github.com/user-attachments/assets/798f96a7-1a7d-42a0-9439-6a43b5040e1c" alt="drawing" width="800" />
 
 * Open the Download folder
-* Right click the download and select Extract All...
+* Right click the Gradle zip download and select Extract All...
 
 <img src="https://github.com/user-attachments/assets/5fa4a888-b0c2-4cc7-9a65-9f9538bfdbf1" alt="drawing" width="800" />
 
