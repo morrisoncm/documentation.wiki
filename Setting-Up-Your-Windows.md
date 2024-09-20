@@ -51,8 +51,13 @@
 
 <img src="https://github.com/user-attachments/assets/5fa4a888-b0c2-4cc7-9a65-9f9538bfdbf1" alt="drawing" width="800" />
 
-* Copy the folder above to the directory below
+* Copy the folder above to the directory below, your user directory
 * It should have the structure below 
+* rename the gradle folder `.gradle`
+* the bin is under the base folder
+
+<img src="https://github.com/user-attachments/assets/3da207cb-756e-4bf5-823e-62081f192194" alt="drawing" width="800" />
+
 
 
 ### Download And Install Eclipse
