@@ -7,7 +7,7 @@
 * Open the Download folder
 * Right click the download and select Extract All...
 
-<img src="https://github.com/user-attachments/assets/173e4e49-4e95-4cb7-9a02-c6c00ce56ca" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/818cb0a7-e1d9-4380-ae68-8f5784c8fc43" alt="drawing" width="800" />
 
 * Copy the folder above to the directory below
 * It should have the structure below 
