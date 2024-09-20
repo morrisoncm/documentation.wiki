@@ -44,6 +44,10 @@
 * Click the link and download [Gradle v8.8](https://gradle.org/releases/) and click the binary only link
 * Clink the link to download directly [Gradle v8.8 binary only](https://gradle.org/next-steps/?version=8.8&format=bin)
 
+![image]()
+<img src="https://github.com/user-attachments/assets/798f96a7-1a7d-42a0-9439-6a43b5040e1c" alt="drawing" width="800" />
+
+
 
 ### Download And Install Eclipse
 ### Download And Install Intellij
