@@ -34,6 +34,10 @@
 
 <img src="https://github.com/user-attachments/assets/2b945c38-1494-43b2-b2df-f5cde1e5e0f0" alt="drawing" width="800" />
 
+* In command prompt type `java -version`
+* In command prompt type `javac -version`
+
+<img src="https://github.com/user-attachments/assets/91844e80-1b28-4a88-8c4a-7e7108e72bf9" alt="drawing" width="800" />
 
 ### Download And Install Gradle
 ### Download And Install Eclipse
