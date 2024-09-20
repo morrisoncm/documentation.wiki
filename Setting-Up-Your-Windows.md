@@ -4,6 +4,11 @@
 
 ![image](https://github.com/user-attachments/assets/451f572e-6ce4-4995-a43c-6e47dedd6bb7)
 
+* Open the Download folder
+* Right click the download and select Extract All...
+
+![image](https://github.com/user-attachments/assets/173e4e49-4e95-4cb7-9a02-c6c00ce56ca0)
+
 ### Download And Install Gradle
 ### Download And Install Eclipse
 ### Download And Install Intellij
