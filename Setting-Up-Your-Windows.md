@@ -13,6 +13,8 @@
 * Copy the folder above to the directory below
 * It should have the structure below 
 
+![image](https://github.com/user-attachments/assets/2792208e-f39a-41d5-ac32-670e8a49ece1)
+
 <img src="https://github.com/user-attachments/assets/f25d2322-6965-4eb7-8e62-e4092caa2a24" alt="drawing" width="800" />
 
 * In the bottom menu search System settings
@@ -37,7 +39,7 @@
 * In command prompt type `java -version`
 * In command prompt type `javac -version`
 
-<img src="https://github.com/user-attachments/assets/91844e80-1b28-4a88-8c4a-7e7108e72bf9" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/2792208e-f39a-41d5-ac32-670e8a49ece1" alt="drawing" width="800" />
 
 ### Download And Install Gradle
 ### Download And Install Eclipse
