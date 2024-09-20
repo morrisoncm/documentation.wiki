@@ -23,10 +23,16 @@
 * Click on the new button on the pop-up dialog
 * Add the variable name `JAVA_HOME`
 * Add the variable value `C:\Users\morri\jdk-22.0.1`
+* This is the base folder it contains the bin
 
 <img src="https://github.com/user-attachments/assets/461356ed-f1de-4c72-a5dc-f4c4ef09ba4f" alt="drawing" width="800" />
 
+* Select the `path` variable
+* Click the Edit button
+* Add the variable value `C:\Users\morri\jdk-22.0.1\bin`
+* It is important we add the bin folder
 
+<img src="https://github.com/user-attachments/assets/2b945c38-1494-43b2-b2df-f5cde1e5e0f0" alt="drawing" width="800" />
 
 
 ### Download And Install Gradle
