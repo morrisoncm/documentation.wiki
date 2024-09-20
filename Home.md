@@ -1,12 +1,12 @@
 Welcome to the documentation, it is a quick guide to get you up and running it cover the following topics 
 
-
+### Repositories
+The following repositories can be viewed and cloned from [morrisoncm](https://github.com/morrisoncm?tab=repositories).
 
 ### Repositories
 The following repositories can be viewed and cloned from [morrisoncm](https://github.com/morrisoncm?tab=repositories).
 
-### SpringBoot
-The following repositories can be viewed and cloned from [morrisoncm](https://github.com/morrisoncm?tab=repositories).
+#### SpringBoot
 * [template-springboot](https://github.com/morrisoncm/template-springboot/blob/main/README.md)
 
 #### Messaging
