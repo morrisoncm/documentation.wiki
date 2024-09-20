@@ -1,4 +1,4 @@
-Welcome to the documentation, it is a quick guide to get you up and running it cover the following topics The following repositories can be viewed and cloned from [morrisoncm](https://github.com/morrisoncm?tab=repositories). Before beginning please complete [Setting Up Your Mac](https://github.com/morrisoncm/documentation/wiki/Setting-Up-Your-Mac) or [Setting Up Your Windows](https://github.com/morrisoncm/documentation/wiki/Setting-Up-Your-Windows).
+Welcome to the documentation, it is a quick guide to get you up and running it cover the following topics. Before beginning please complete [Setting Up Your Mac](https://github.com/morrisoncm/documentation/wiki/Setting-Up-Your-Mac) or [Setting Up Your Windows](https://github.com/morrisoncm/documentation/wiki/Setting-Up-Your-Windows). The following repositories can be viewed and cloned from [morrisoncm](https://github.com/morrisoncm?tab=repositories)
 
 ## Repositories
 ### SpringBoot
