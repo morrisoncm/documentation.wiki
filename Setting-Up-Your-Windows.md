@@ -17,6 +17,7 @@
 * In the bottom menu search System settings
 <img src="https://github.com/user-attachments/assets/77434b0a-9e9a-4a97-96e6-ffc7a3fa2fb1" alt="drawing" width="800" />
 
+* Click on the new button on the pop-up dialog
 * Add the variable name `JAVA_HOME`
 * Add the variable value `C:\Users\morri\jdk-22.0.1`
 
