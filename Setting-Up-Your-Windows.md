@@ -17,6 +17,11 @@
 * In the bottom menu search System settings
 <img src="https://github.com/user-attachments/assets/77434b0a-9e9a-4a97-96e6-ffc7a3fa2fb1" alt="drawing" width="800" />
 
+* 
+<img src="https://github.com/user-attachments/assets/461356ed-f1de-4c72-a5dc-f4c4ef09ba4f" alt="drawing" width="800" />
+
+
+
 
 ### Download And Install Gradle
 ### Download And Install Eclipse
