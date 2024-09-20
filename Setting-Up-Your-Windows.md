@@ -9,6 +9,11 @@
 
 ![image](https://github.com/user-attachments/assets/173e4e49-4e95-4cb7-9a02-c6c00ce56ca0)
 
+* Copy the folder above to the directory below
+* It should have the structure below 
+
+![image](https://github.com/user-attachments/assets/b117aaba-5814-4d24-92a3-6aaf8be055b6)
+
 ### Download And Install Gradle
 ### Download And Install Eclipse
 ### Download And Install Intellij
