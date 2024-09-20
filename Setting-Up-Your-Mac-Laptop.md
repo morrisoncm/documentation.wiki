@@ -1,6 +1,6 @@
 ### Download & Install Java
-### Download And Install Gradle
-### Download And Install Eclipse
-### Download And Install Intellij
-### Download And Install Lombok
-### Download And Install NPM and Node
+### Download & Install Gradle
+### Download & Install Eclipse
+### Download & stall Intellij
+### Download & Install Lombok
+### Download & NPM & Node
