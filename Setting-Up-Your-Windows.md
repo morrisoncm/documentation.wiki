@@ -40,6 +40,11 @@
 <img src="https://github.com/user-attachments/assets/2792208e-f39a-41d5-ac32-670e8a49ece1" alt="drawing" width="800" />
 
 ### Download And Install Gradle
+
+* Click the link and download [Gradle v8.8](https://gradle.org/releases/) and click the binary only link
+* Clink the link to download directly [Gradle v8.8 binary only](https://gradle.org/next-steps/?version=8.8&format=bin)
+
+
 ### Download And Install Eclipse
 ### Download And Install Intellij
 ### Download And Install Lombok
