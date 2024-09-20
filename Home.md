@@ -18,5 +18,4 @@ Welcome to the documentation, it is a quick guide to get you up and running. It 
 * [persistence-redis](https://github.com/morrisoncm/persistence-redis/blob/main/README.md)
 
 ## AWS
-* Coming Soon1
-
+* Coming Soon!
