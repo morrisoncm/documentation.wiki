@@ -1,5 +1,6 @@
 ### Download And Install Java
-* Download the [openJDK](https://jdk.java.net/archive/), or directly using [openJDK windows 64](https://download.java.net/java/GA/jdk22.0.2/c9ecb94cd31b495da20a27d4581645e8/9/GPL/openjdk-22.0.2_windows-x64_bin.zip).
+* Download the Windows 64 zip i Chrome by click the link [openJDK](https://jdk.java.net/archive/)
+* Download the link to download directly [openJDK windows 64](https://download.java.net/java/GA/jdk22.0.2/c9ecb94cd31b495da20a27d4581645e8/9/GPL/openjdk-22.0.2_windows-x64_bin.zip).
 
 ![image](https://github.com/user-attachments/assets/912512d4-476c-492d-bf35-767ce770b8b4)
 
