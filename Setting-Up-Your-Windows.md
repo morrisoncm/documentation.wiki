@@ -46,6 +46,13 @@
 
 <img src="https://github.com/user-attachments/assets/798f96a7-1a7d-42a0-9439-6a43b5040e1c" alt="drawing" width="800" />
 
+* Open the Download folder
+* Right click the download and select Extract All...
+
+<img src="https://github.com/user-attachments/assets/5fa4a888-b0c2-4cc7-9a65-9f9538bfdbf1" alt="drawing" width="800" />
+
+* Copy the folder above to the directory below
+* It should have the structure below 
 
 
 ### Download And Install Eclipse
