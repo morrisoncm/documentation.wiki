@@ -13,8 +13,6 @@
 * Copy the folder above to the directory below
 * It should have the structure below 
 
-![image](https://github.com/user-attachments/assets/2792208e-f39a-41d5-ac32-670e8a49ece1)
-
 <img src="https://github.com/user-attachments/assets/f25d2322-6965-4eb7-8e62-e4092caa2a24" alt="drawing" width="800" />
 
 * In the bottom menu search System settings
