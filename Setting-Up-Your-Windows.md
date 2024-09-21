@@ -70,7 +70,7 @@
 * Add the variable value `C:\Users\morri\.gradle`
 * This is the base folder it contains the bin
 
-<img src="https://github.com/user-attachments/assets/3da207cb-756e-4bf5-823e-62081f192194" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/2a100c34-04bf-41c6-a61b-65296f81781c" alt="drawing" width="800" />
 
 * Select the `path` variable
 * Click the Edit button
