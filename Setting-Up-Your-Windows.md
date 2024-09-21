@@ -63,7 +63,7 @@
 * Add the variable value `C:\Users\morri\.gradle`
 * This is the base folder it contains the bin
 
-<img src="https://github.com/user-attachments/assets/3da207cb-756e-4bf5-823e-62081f192194" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/130e66b0-08d2-45b7-a40a-5421b720b3ca" alt="drawing" width="800" />
 
 * Click on the new button on the pop-up dialog
 * Add the variable name `GRADLE_USER_HOME`
