@@ -34,8 +34,8 @@
 
 <img src="https://github.com/user-attachments/assets/2b945c38-1494-43b2-b2df-f5cde1e5e0f0" alt="drawing" width="800" />
 
-* In command prompt type `java -version`
-* In command prompt type `javac -version`
+* In command prompt type `java -version` and press Enter
+* In command prompt type `javac -version` and press Enter
 
 <img src="https://github.com/user-attachments/assets/2792208e-f39a-41d5-ac32-670e8a49ece1" alt="drawing" width="800" />
 
@@ -78,6 +78,13 @@
 * It is important we add the bin folder
 
 <img src="https://github.com/user-attachments/assets/2e1d2f73-fdf7-4581-a46f-48508b4dc94d" alt="drawing" width="800" />
+
+* In MS-DOS type `echo %GRADLE_HOME` and press Enter
+* In MS-DOS type `echo %GRADLE_USER_HOME` and press Enter
+* In MS-DOS type `gradle -v` and press Enter
+
+<img src="https://github.com/user-attachments/assets/99954e03-4902-4f82-9ed9-86fb4c060d82" alt="drawing" width="800" />
+
 
 ### Download And Install Eclipse
 ### Download And Install Intellij
