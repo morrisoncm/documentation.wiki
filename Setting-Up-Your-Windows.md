@@ -77,7 +77,7 @@
 * Add the variable value `C:\Users\morri\.gradle\bin`
 * It is important we add the bin folder
 
-<img src="https://github.com/user-attachments/assets/3da207cb-756e-4bf5-823e-62081f192194" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/2e1d2f73-fdf7-4581-a46f-48508b4dc94d" alt="drawing" width="800" />
 
 ### Download And Install Eclipse
 ### Download And Install Intellij
