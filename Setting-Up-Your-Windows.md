@@ -58,7 +58,26 @@
 
 <img src="https://github.com/user-attachments/assets/3da207cb-756e-4bf5-823e-62081f192194" alt="drawing" width="800" />
 
+* Click on the new button on the pop-up dialog
+* Add the variable name `GRADLE_HOME`
+* Add the variable value `C:\Users\morri\.gradle`
+* This is the base folder it contains the bin
 
+<img src="https://github.com/user-attachments/assets/3da207cb-756e-4bf5-823e-62081f192194" alt="drawing" width="800" />
+
+* Click on the new button on the pop-up dialog
+* Add the variable name `GRADLE_USER_HOME`
+* Add the variable value `C:\Users\morri\.gradle`
+* This is the base folder it contains the bin
+
+<img src="https://github.com/user-attachments/assets/3da207cb-756e-4bf5-823e-62081f192194" alt="drawing" width="800" />
+
+* Select the `path` variable
+* Click the Edit button
+* Add the variable value `C:\Users\morri\.gradle\bin`
+* It is important we add the bin folder
+
+<img src="https://github.com/user-attachments/assets/3da207cb-756e-4bf5-823e-62081f192194" alt="drawing" width="800" />
 
 ### Download And Install Eclipse
 ### Download And Install Intellij
