@@ -91,6 +91,7 @@
 
 * In MS-DOS type `echo %GRADLE_HOME%` and press Enter
 * In MS-DOS type `echo %GRADLE_USER_HOME%` and press Enter
+* In MS-DOS type `echo %PATH%` and press Enter
 * In MS-DOS type `gradle -v` and press Enter
 
 <img src="https://github.com/user-attachments/assets/99954e03-4902-4f82-9ed9-86fb4c060d82" alt="drawing" width="800" />
