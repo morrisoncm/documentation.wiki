@@ -123,6 +123,11 @@
 
 <img src="https://github.com/user-attachments/assets/3af6d1ce-a987-4414-a9c8-f79f12118836c" alt="drawing" width="800" />
 
+* Click the eclipse icon in the folder you save to above
+
+<img src="https://github.com/user-attachments/assets/47f4d370-f8c1-4187-b24e-5c87d3284901" alt="drawing" width="800" />
+
+
 
 ### Download And Install Intellij
 ### Download And Install Lombok
