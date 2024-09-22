@@ -89,13 +89,19 @@
 
 <img src="https://github.com/user-attachments/assets/2e1d2f73-fdf7-4581-a46f-48508b4dc94d" alt="drawing" width="800" />
 
-* In MS-DOS type `echo %GRADLE_HOME%` and press Enter
-* In MS-DOS type `echo %GRADLE_USER_HOME%` and press Enter
-* In MS-DOS type `echo %PATH%` and press Enter
-* In MS-DOS type `gradle -v` and press Enter
+* In Command Prompt type `echo %GRADLE_HOME%` and press Enter,  this will display the path to your Gradle parent directory
+* In Command Prompt type `echo %GRADLE_USER_HOME%` and press Enter, this will display the path to your Gradle parent directory
+* In Command Prompt type `echo %PATH%` and press Enter, this will display the Gradle bin folder added
+* In Command Prompt type `gradle -v` and press Enter,  this will display the Gradle version you are running
 
-<img src="https://github.com/user-attachments/assets/99954e03-4902-4f82-9ed9-86fb4c060d82" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/5a89701f-1bac-4079-b3ea-708733092704" alt="drawing" width="800" />
 
+* In PowerShell type `echo $env:GRADLE_HOME` and press Enter,  this will display the path to your Gradle parent directory
+* In PowerShell type `echo $env:GRADLE_USER_HOME` and press Enter, this will display the path to your Gradle parent directory
+* In PowerShell type `echo $env:PATH` and press Enter, this will display the Gradle bin folder added
+* In PowerShell type `gradle -v` and press Enter,  this will display the Gradle version you are running
+
+<img src="https://github.com/user-attachments/assets/473a447e-b5d7-472e-8d94-ff344cbaf9fc" alt="drawing" width="800" />
 
 ### Download And Install Eclipse
 ### Download And Install Intellij
