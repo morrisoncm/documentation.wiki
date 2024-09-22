@@ -103,6 +103,10 @@
 
 <img src="https://github.com/user-attachments/assets/473a447e-b5d7-472e-8d94-ff344cbaf9fc" alt="drawing" width="800" />
 
+### Verify Java And Gradle
+* We will follow the Gradle Guide [Building Java Applications Sample](https://docs.gradle.org/current/samples/sample_building_java_applications.html)
+<img src="https://github.com/user-attachments/assets/9c0716e1-36b7-48fd-a2b7-dd1f6d11dac9" alt="drawing" width="800" />
+
 ### Download And Install Eclipse
 
 * In your browser enter the following URL https://www.eclipse.org/downloads/packages/installer
