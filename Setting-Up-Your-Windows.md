@@ -114,9 +114,18 @@
 
 <img src="https://github.com/user-attachments/assets/0dd86603-889e-409b-b789-8661e7d38556" alt="drawing" width="800" />
 
+* Double click the Eclipse icon in the Download folder, eclipse-inst-jre-win64
+* Click the Eclipse IDE for Enterprise Java and Web Developers
+
+<img src="https://github.com/user-attachments/assets/82560024-b48d-4f36-bac2-342e5a49f28c" alt="drawing" width="800" />
+
+* Click the install button
+
+<img src="https://github.com/user-attachments/assets/3af6d1ce-a987-4414-a9c8-f79f12118836c" alt="drawing" width="800" />
+
 
 ### Download And Install Intellij
-##l# Download And Install Lombok
+### Download And Install Lombok
 ### Download And Install NPM and 
 
 ### Official Documentation
