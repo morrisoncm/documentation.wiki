@@ -106,9 +106,14 @@
 ### Download And Install Eclipse
 
 * In your browser enter the following URL https://www.eclipse.org/downloads/packages/installer
-* Click the link to download Windows x86_64
+* Click the link Windows x86_64 to go to the download page for Windows x86_64
 
 <img src="https://github.com/user-attachments/assets/ad35fab2-b00f-4933-b507-6a2054adddbd" alt="drawing" width="800" />
+
+* Click the Download button
+
+<img src="https://github.com/user-attachments/assets/0dd86603-889e-409b-b789-8661e7d38556" alt="drawing" width="800" />
+
 
 ### Download And Install Intellij
 ##l# Download And Install Lombok
