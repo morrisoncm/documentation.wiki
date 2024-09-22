@@ -105,7 +105,8 @@
 
 ### Verify Java And Gradle
 * We will follow the Gradle Guide [Building Java Applications Sample](https://docs.gradle.org/current/samples/sample_building_java_applications.html)
-<img src="https://github.com/user-attachments/assets/9c0716e1-36b7-48fd-a2b7-dd1f6d11dac9" alt="drawing" width="800" />
+
+<img src="https://github.com/user-attachments/assets/6a658c0e-fd96-49e8-8551-7df233d13471" alt="drawing" width="800" />
 
 ### Download And Install Eclipse
 
