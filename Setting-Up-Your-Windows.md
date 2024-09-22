@@ -39,6 +39,13 @@
 
 <img src="https://github.com/user-attachments/assets/2792208e-f39a-41d5-ac32-670e8a49ece1" alt="drawing" width="800" />
 
+* In PowerShell type `echo $env:JAVA_HOME` and press Enter, this will display the path to your Java parent directory
+* In PowerShell type `echo $env:PATH` and press Enter, this will display the Java bin folder added
+* In PowerShell type `java -version` and press Enter, this will display the Java version you are running
+* In PowerShell type `javac -version` and press Enter, this will display the Java compiler version you are running
+<img src="https://github.com/user-attachments/assets/8838237d-f9c8-4310-8803-507dbe2e09e3" alt="drawing" width="800" />
+
+
 ### Download And Install Gradle
 
 * Click the link and download [Gradle v8.8](https://gradle.org/releases/) and click the binary only link
