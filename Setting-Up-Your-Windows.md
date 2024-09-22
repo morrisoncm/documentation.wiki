@@ -34,15 +34,18 @@
 
 <img src="https://github.com/user-attachments/assets/2b945c38-1494-43b2-b2df-f5cde1e5e0f0" alt="drawing" width="800" />
 
-* In command prompt type `java -version` and press Enter
-* In command prompt type `javac -version` and press Enter
+* In Command Prompt type `echo %JAVA_HOME%` and press Enter, this will display the path to your Java parent directory
+* In Command Prompt type `echo %PATH%` and press Enter, this will display the Java bin folder added
+* In Command Prompt type `java -version` and press Enter, this will display the Java version you are running
+* In Command Prompt type `javac -version` and press Enter, this will display the Java compiler version you are running
 
-<img src="https://github.com/user-attachments/assets/2792208e-f39a-41d5-ac32-670e8a49ece1" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/a4604331-eb60-48f7-a448-b2f33bd5f506" alt="drawing" width="800" />
 
 * In PowerShell type `echo $env:JAVA_HOME` and press Enter, this will display the path to your Java parent directory
 * In PowerShell type `echo $env:PATH` and press Enter, this will display the Java bin folder added
 * In PowerShell type `java -version` and press Enter, this will display the Java version you are running
 * In PowerShell type `javac -version` and press Enter, this will display the Java compiler version you are running
+
 <img src="https://github.com/user-attachments/assets/8838237d-f9c8-4310-8803-507dbe2e09e3" alt="drawing" width="800" />
 
 
