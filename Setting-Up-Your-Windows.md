@@ -94,7 +94,7 @@
 * In Command Prompt type `echo %PATH%` and press Enter, this will display the Gradle bin folder added
 * In Command Prompt type `gradle -v` and press Enter,  this will display the Gradle version you are running
 
-<img src="https://github.com/user-attachments/assets/5a89701f-1bac-4079-b3ea-708733092704" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/8e56feac-bf52-45d7-9b73-0e9fff3fc4ae" alt="drawing" width="800" />
 
 * In PowerShell type `echo $env:GRADLE_HOME` and press Enter,  this will display the path to your Gradle parent directory
 * In PowerShell type `echo $env:GRADLE_USER_HOME` and press Enter, this will display the path to your Gradle parent directory
