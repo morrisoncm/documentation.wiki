@@ -105,8 +105,45 @@
 
 ### Verify Java And Gradle
 * We will follow the Gradle Guide [Building Java Applications Sample](https://docs.gradle.org/current/samples/sample_building_java_applications.html)
+`
+Select type of project to generate:
+  1: basic
+  2: application
+  3: library
+  4: Gradle plugin
+Enter selection (default: basic) [1..4] 1
+
+Select implementation language:
+  1: C++
+  2: Groovy
+  3: Java
+  4: Kotlin
+  5: Scala
+  6: Swift
+Enter selection (default: Java) [1..6] 1
+
+Select build script DSL:
+  1: Kotlin
+  2: Groovy
+Enter selection (default: Groovy) [1..2] 2
+
+Select test framework:
+  1: JUnit 4
+  2: TestNG
+  3: Spock
+  4: JUnit Jupiter
+Enter selection (default: JUnit 4) [1..4]4
+
+Project name (default: java-gradle-demo):
+Source package (default: java-gradle-demo):`
 
 <img src="https://github.com/user-attachments/assets/6a658c0e-fd96-49e8-8551-7df233d13471" alt="drawing" width="800" />
+
+* In PowerShell type `cd git\java-gradle-demo' and press Enter
+* In PowerShell type `gradle run' and press Enter
+* In PowerShell we  can see the message 'Hello World!`
+<img src="https://github.com/user-attachments/assets/8d9745ac-2d4b-4a4d-b888-47bb760d0692" alt="drawing" width="800" />
+
 
 ### Download And Install Eclipse
 
