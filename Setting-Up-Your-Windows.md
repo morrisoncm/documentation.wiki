@@ -180,7 +180,9 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/47f4d370-f8c1-4187-b24e-5c87d3284901" alt="drawing" width="800" />
 
+* Below we have created the workspace to import our java-gradle-demo project above
 
+<img src="https://github.com/user-attachments/assets/9cbe279e-ded5-427f-8cda-83bbaef462fc" alt="drawing" width="800" />
 
 ### Download And Install Intellij
 ### Download And Install Lombok
