@@ -105,7 +105,7 @@
 
 ### Verify Java And Gradle
 * We will follow the Gradle Guide [Building Java Applications Sample](https://docs.gradle.org/current/samples/sample_building_java_applications.html)
-`
+```
 Select type of project to generate:
   1: basic
   2: application
@@ -135,7 +135,8 @@ Select test framework:
 Enter selection (default: JUnit 4) [1..4]4
 
 Project name (default: java-gradle-demo):
-Source package (default: java-gradle-demo):`
+Source package (default: java-gradle-demo):
+```
 
 <img src="https://github.com/user-attachments/assets/6a658c0e-fd96-49e8-8551-7df233d13471" alt="drawing" width="800" />
 
