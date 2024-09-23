@@ -104,40 +104,60 @@
 <img src="https://github.com/user-attachments/assets/473a447e-b5d7-472e-8d94-ff344cbaf9fc" alt="drawing" width="800" />
 
 ### Verify Java And Gradle
+
 * We will follow the Gradle Guide [Building Java Applications Sample](https://docs.gradle.org/current/samples/sample_building_java_applications.html)
+* In Command Prompt create directory by typing `mkdir git\java-gradle-demo` and press Enter
+* In Command Prompt change directory by typing `cd git\java-gradle-demo` and press Enter
+* In Command Prompt type `gradle init` and press Enter
+* Below you will be presented with a set of questions and the responses to verify our Java Gradle setup
 ```
-Select type of project to generate:
-  1: basic
-  2: application
-  3: library
-  4: Gradle plugin
-Enter selection (default: basic) [1..4] 1
+Select type of build to generate:
+  1: Application
+  2: Library
+  3: Gradle plugin
+  4: Basic (build structure only)
+Enter selection (default: Application) [1..4] 1
 
 Select implementation language:
-  1: C++
-  2: Groovy
-  3: Java
-  4: Kotlin
-  5: Scala
+  1: Java
+  2: Kotlin
+  3: Groovy
+  4: Scala
+  5: C++
   6: Swift
 Enter selection (default: Java) [1..6] 1
+
+Enter target Java version (min: 7, default: 21): 22
+
+Project name (default: java-gradle-demo):
+
+Select application structure:
+  1: Single application project
+  2: Application and library project
+Enter selection (default: Single application project) [1..2] 1
 
 Select build script DSL:
   1: Kotlin
   2: Groovy
-Enter selection (default: Groovy) [1..2] 2
+Enter selection (default: Kotlin) [1..2] 2
 
 Select test framework:
   1: JUnit 4
   2: TestNG
   3: Spock
   4: JUnit Jupiter
-Enter selection (default: JUnit 4) [1..4]4
+Enter selection (default: JUnit Jupiter) [1..4] 4
 
-Project name (default: java-gradle-demo):
-Source package (default: java-gradle-demo):
+Generate build using new APIs and behavior (some features may change in the next minor release)? (default: no) [yes, no] yes
+
+
+> Task :init
+To learn more about Gradle by exploring our Samples at https://docs.gradle.org/8.8/samples/sample_building_java_applications.html
+
+BUILD SUCCESSFUL in 16m 46s
+1 actionable task: 1 executed
+C:\Users\morri\git\java-gradle-demo>
 ```
-
 <img src="https://github.com/user-attachments/assets/6a658c0e-fd96-49e8-8551-7df233d13471" alt="drawing" width="800" />
 
 * In PowerShell type `cd git\java-gradle-demo' and press Enter
