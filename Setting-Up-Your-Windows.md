@@ -147,16 +147,6 @@ Select test framework:
   3: Spock
   4: JUnit Jupiter
 Enter selection (default: JUnit Jupiter) [1..4] 4
-
-Generate build using new APIs and behavior (some features may change in the next minor release)? (default: no) [yes, no] yes
-
-
-> Task :init
-To learn more about Gradle by exploring our Samples at https://docs.gradle.org/8.8/samples/sample_building_java_applications.html
-
-BUILD SUCCESSFUL in 16m 46s
-1 actionable task: 1 executed
-C:\Users\morri\git\java-gradle-demo>
 ```
 <img src="https://github.com/user-attachments/assets/6a658c0e-fd96-49e8-8551-7df233d13471" alt="drawing" width="800" />
 
