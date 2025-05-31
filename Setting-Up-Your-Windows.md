@@ -187,13 +187,14 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 ### Download And Install Intellij
 * In your browser enter the following URL https://www.jetbrains.com/idea/download/?section=windows
 * Select your operating system and click
-  
-![image](https://github.com/user-attachments/assets/77f980ad-f4a4-4405-90ba-36b53898f50b)
+ 
+<img src="https://github.com/user-attachments/assets/77f980ad-f4a4-4405-90ba-36b53898f50b" alt="drawing" width="800" />
 
 * Scroll to the bottom of the page for the community edition, the free version
 * Click the download button
 
-![image](https://github.com/user-attachments/assets/3833eec2-41f1-4021-ac4a-a744c18cb24b)
+<img src="https://github.com/user-attachments/assets/3833eec2-41f1-4021-ac4a-a744c18cb24b" alt="drawing" width="800" />
+
 
 * Double click the Intellij icon in the Download folder, to extract
 
