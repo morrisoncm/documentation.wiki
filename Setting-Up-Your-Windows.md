@@ -200,6 +200,14 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/ce8f03a3-ccc3-47de-b0c3-32986c7d4696" alt="drawing" width="800" />
 
+* In the extracted folder click the idea64 icon to open Intellij
+
+<img src="https://github.com/user-attachments/assets/08ca803e-331f-44b7-b54b-fb80d3d93e0f" alt="drawing" width="800" />
+
+* Below we can see the IDE Intellij
+
+<img src="https://github.com/user-attachments/assets/cfd45154-7570-4803-92dc-979ce5cc88e1" alt="drawing" width="800" />
+
 ### Download And Install Lombok
 * In your browser enter the following URL
 * Click the Download button
