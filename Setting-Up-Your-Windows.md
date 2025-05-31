@@ -215,8 +215,15 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 <img src="https://github.com/user-attachments/assets/70e591a9-aa4f-45d1-a239-5a4a17696268" alt="drawing" width="800" />
 
 * Open Terminal and run the following command, to run and install Lombok
+* In Terminal type Download and press Enter
+* In Terminal type java -jar lombok.jar to run the jar
 
 <img src="https://github.com/user-attachments/assets/a18b0a8c-dac7-45f8-a874-55ebb68f5e6d" alt="drawing" width="800" />
+
+* The pop-up is shown in the screenshot below
+* Follow the instructions for installing lombok for Eclipse by clicking the Install/Update button
+
+![image](https://github.com/user-attachments/assets/2a2c9c44-7121-4b59-b7cd-04446cdefbf0)
 
 ### Download And Install NPM and Node
 * In your browser enter the following URL
