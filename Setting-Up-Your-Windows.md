@@ -163,6 +163,7 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/ad35fab2-b00f-4933-b507-6a2054adddbd" alt="drawing" width="800" />
 
+
 * Click the Download button
 
 <img src="https://github.com/user-attachments/assets/0dd86603-889e-409b-b789-8661e7d38556" alt="drawing" width="800" />
@@ -188,13 +189,12 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 * In your browser enter the following URL https://www.jetbrains.com/idea/download/?section=windows
 * Select your operating system and click
  
-<img src="https://github.com/user-attachments/assets/77f980ad-f4a4-4405-90ba-36b53898f50b" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/02c824ed-01a6-46ee-89a0-cfb9772dcbc" alt="drawing" width="800" />
 
 * Scroll to the bottom of the page for the community edition, the free version
 * Click the download button
 
-<img src="https://github.com/user-attachments/assets/3833eec2-41f1-4021-ac4a-a744c18cb24b" alt="drawing" width="800" />
-
+<img src="https://github.com/user-attachments/assets/8e963070-f240-4855-95d3-c2731a8a1540" alt="drawing" width="800" />
 
 * Double click the Intellij icon in the Download folder, to extract
 
