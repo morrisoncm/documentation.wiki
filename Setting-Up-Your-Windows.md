@@ -235,7 +235,10 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 * Open the Downloads folder and double click the downloaded node file
 <img src="https://github.com/user-attachments/assets/62be6177-29d7-436b-a4cc-6a7d6395886a" alt="drawing" width="800" />
 
+* Follow the instructions in the pop-up
+* Click the next button to install node
 
+<img src="https://github.com/user-attachments/assets/7e5c901f-d27d-4b5e-8af7-0873cb054751" alt="drawing" width="800" />
 
 
 ### Official Documentation
