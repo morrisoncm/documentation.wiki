@@ -17,6 +17,3 @@ Welcome to the documentation, it is a quick guide to get you up and running. Bef
 * [persistence-jpa2](https://github.com/morrisoncm/persistence-jpa2/blob/main/README.md)
 * [persistence-mybatis](https://github.com/morrisoncm/persistence-mybatis/blob/main/README.md)
 * [persistence-redis](https://github.com/morrisoncm/persistence-redis/blob/main/README.md)
-
-## AWS
-* Coming Soon!
