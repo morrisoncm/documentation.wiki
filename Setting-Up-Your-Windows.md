@@ -223,7 +223,8 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 * The pop-up is shown in the screenshot below
 * Follow the instructions for installing lombok for Eclipse by clicking the Install/Update button
 
-![image](https://github.com/user-attachments/assets/2a2c9c44-7121-4b59-b7cd-04446cdefbf0)
+<img src="https://github.com/user-attachments/assets/2a2c9c44-7121-4b59-b7cd-04446cdefbf0" alt="drawing" width="800" />
+
 
 ### Download And Install NPM and Node
 * In your browser enter the following URL
