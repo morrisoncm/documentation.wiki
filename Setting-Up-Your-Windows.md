@@ -214,9 +214,9 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/70e591a9-aa4f-45d1-a239-5a4a17696268" alt="drawing" width="800" />
 
-* Open Terminal and run the following command, to run and install Lombok
-* In Terminal type Download and press Enter
-* In Terminal type java -jar lombok.jar to run the jar
+* Open PowerShell or Command Prompt and run the following command, to run and install Lombok
+* In type Download and press Enter
+* In PowerShell or Command Prompt type java -jar lombok.jar to run the jar
 
 <img src="https://github.com/user-attachments/assets/a18b0a8c-dac7-45f8-a874-55ebb68f5e6d" alt="drawing" width="800" />
 
@@ -239,6 +239,13 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 * Click the next button to install node
 
 <img src="https://github.com/user-attachments/assets/7e5c901f-d27d-4b5e-8af7-0873cb054751" alt="drawing" width="800" />
+
+* Confirm the installation in command prompt
+* In command prompt type npm -v and press enter
+* In command prompt type node -v and press enter
+
+<img src="https://github.com/user-attachments/assets/2b462cbd-18d8-4176-898e-2784a53ad78a" alt="drawing" width="800" />
+
 
 
 ### Official Documentation
