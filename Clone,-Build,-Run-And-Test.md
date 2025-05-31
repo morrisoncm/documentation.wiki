@@ -4,7 +4,8 @@
 ## Clone
 * In your browser enter https://github.com/morrisoncm/template-springboot/tree/main
 * Click the green code button 
-* In the pop-up select HTTPS or ssh for your system and Copy url to copyboard
+* In the pop-up select HTTPS or ssh for your system and Copy url to clipboard
+
 ![image](https://github.com/user-attachments/assets/05a9c9cf-88f8-45f6-9721-b136f2e13e54)
 
 ## Build
