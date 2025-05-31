@@ -185,8 +185,24 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 <img src="https://github.com/user-attachments/assets/9cbe279e-ded5-427f-8cda-83bbaef462fc" alt="drawing" width="800" />
 
 ### Download And Install Intellij
+* In your browser enter the following URL https://www.jetbrains.com/idea/download/?section=windows
+* Select your operating system and click  
+![image](https://github.com/user-attachments/assets/77f980ad-f4a4-4405-90ba-36b53898f50b)
+* Scroll to the bottom of the page for the community edition, the free version
+* Click the download button
+![image](https://github.com/user-attachments/assets/3833eec2-41f1-4021-ac4a-a744c18cb24b)
+* Double click the Intellij icon in the Download folder, to extract
+
 ### Download And Install Lombok
-### Download And Install NPM and 
+* In your browser enter the following URL
+* Click the Download button
+* Open Terminal and run the following command, to run and install Lombok
+
+### Download And Install NPM and Node
+* In your browser enter the following URL
+* Click the Download button
+* Open Terminal and run the following command, to run and install Lombok
+
 
 ### Official Documentation
 
