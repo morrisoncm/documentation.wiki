@@ -209,8 +209,10 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 <img src="https://github.com/user-attachments/assets/cfd45154-7570-4803-92dc-979ce5cc88e1" alt="drawing" width="800" />
 
 ### Download And Install Lombok
-* In your browser enter the following URL
+* In your browser enter the following URL https://projectlombok.org/download
 * Click the Download button
+<img src="https://github.com/user-attachments/assets/70e591a9-aa4f-45d1-a239-5a4a17696268" alt="drawing" width="800" />
+
 * Open Terminal and run the following command, to run and install Lombok
 
 ### Download And Install NPM and Node
