@@ -198,6 +198,8 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 * Double click the Intellij icon in the Download folder, to extract
 
+<img src="https://github.com/user-attachments/assets/ce8f03a3-ccc3-47de-b0c3-32986c7d4696" alt="drawing" width="800" />
+
 ### Download And Install Lombok
 * In your browser enter the following URL
 * Click the Download button
