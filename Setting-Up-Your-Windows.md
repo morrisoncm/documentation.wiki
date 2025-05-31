@@ -227,9 +227,15 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 
 ### Download And Install NPM and Node
-* In your browser enter the following URL
-* Click the Download button
-* Open Terminal and run the following command, to run and install Lombok
+* In your browser enter the following URL https://nodejs.org/en/download
+* Click the Windows Installer (.msi) button
+
+<img src="https://github.com/user-attachments/assets/d773a92a-db03-4736-a9b6-4f087901cf0f" alt="drawing" width="800" />
+
+* Open the Downloads folder and double click the downloaded node file
+<img src="https://github.com/user-attachments/assets/62be6177-29d7-436b-a4cc-6a7d6395886a" alt="drawing" width="800" />
+
+
 
 
 ### Official Documentation
