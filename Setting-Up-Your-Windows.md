@@ -255,5 +255,6 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 * [Spring Topical Guides](https://spring.io/guides#topical-guides)
 * [Gradle](https://gradle.org/install/)
 * [Gradle Guildes](https://gradle.org/guides/)
+* [MVN Repositories](https://mvnrepository.com/)
 * [Node Documentation](https://nodejs.org/docs/latest/api/)
 * [PostmanAPI](https://gradle.org/install/)
