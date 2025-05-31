@@ -189,7 +189,7 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 * In your browser enter the following URL https://www.jetbrains.com/idea/download/?section=windows
 * Select your operating system and click
  
-<img src="https://github.com/user-attachments/assets/02c824ed-01a6-46ee-89a0-cfb9772dcbc" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/9b2694d0-16ae-40d8-b603-871c2dee1976" alt="drawing" width="800" />
 
 * Scroll to the bottom of the page for the community edition, the free version
 * Click the download button
