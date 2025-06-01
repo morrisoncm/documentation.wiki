@@ -1,5 +1,5 @@
 ### Overview
-* This section provides a comprehensive guide to setting up a Windows development environment for Java, Spring Boot, React, Gradle, and Node.js. We'll cover installations and configurations using command-line tools, as well as popular Integrated Development Environments (IDEs) like Eclipse, Visual Studio Code, and IntelliJ.
+* This section provides a comprehensive guide to setting up a Windows development environment for Java, Spring Boot, React, Node.js, Gradle, GIT and Postman software. We'll cover installations and configurations using command-line tools, as well as popular Integrated Development Environments (IDEs) like Eclipse, Visual Studio Code, and IntelliJ.
 
 ### Download And Install Java
 
