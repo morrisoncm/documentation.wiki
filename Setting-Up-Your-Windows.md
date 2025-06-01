@@ -289,9 +289,20 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 <img src="https://github.com/user-attachments/assets/15e3c40b-3eef-465d-9f3a-4e26a3a7d5a8" alt="drawing" width="800" />
 
 * In your Downloads folder double and follow the instructions in the installation wizard
-* This will automatically install postman
+* This will automatically install postman, Postman might launch and present a welcome screen, asking you to sign in or create an account.
+* You can usually "Skip and go to the app" or choose a lightweight client option to proceed without signing in immediately.
 
 <img src="https://github.com/user-attachments/assets/fe0bfa4e-a50b-45bd-abe3-a79f082125c6" alt="drawing" width="800" />
+
+* Click on the "+" icon or "New" button (usually in the top left) and select "HTTP Request".
+* In the URL bar type https://postman-echo.com/get?message=Hello&Audience=World!
+* Ensure the HTTP method dropdown next to the URL is set to "GET".
+* Click the "Send" button.
+* If Postman is working correctly, you should see a response in the lower pane, status code of 200 OK and JSON data echoing the parameters you sent.
+
+<img src="https://github.com/user-attachments/assets/9996963e-641b-4a37-bc50-db80c82296a3" alt="drawing" width="800" />
+
+
 
 ### Official Documentation
 
@@ -302,4 +313,4 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 * [Gradle Guildes](https://gradle.org/guides/)
 * [MVN Repositories](https://mvnrepository.com/)
 * [Node Documentation](https://nodejs.org/docs/latest/api/)
-* [PostmanAPI](https://gradle.org/install/)
+* [PostmanAPI](https://community.postman.com/t/postman-api-testing-tutorial-for-beginner/64511)
