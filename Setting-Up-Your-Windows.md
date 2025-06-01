@@ -254,14 +254,15 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/7e5c901f-d27d-4b5e-8af7-0873cb054751" alt="drawing" width="800" />
 
-* Confirm the installation in command prompt
-* In command prompt type npm -v and press enter
+* Confirm the installation in Command Prompt
+* In Command Prompt type npm -v and press enter
 * In command prompt type node -v and press enter
 
 <img src="https://github.com/user-attachments/assets/2b462cbd-18d8-4176-898e-2784a53ad78a" alt="drawing" width="800" />
 
 ### Download Git For Windows
 
+* GIT is used for version control, allowing developers to track changes in source code, collaborate efficiently, and manage different versions of a software project.
 * Enter the following URL in your browser https://git-scm.com/download/win to begin
 
 <img src="https://github.com/user-attachments/assets/fbc76389-be08-4515-a2f1-22fc6f1850d5" alt="drawing" width="800" />
@@ -274,7 +275,8 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/9990fc8c-0b02-47d2-9963-7d33f0a73ac9" alt="drawing" width="800" />
 
-* Open Command Prompt and type git --version and press enter to verify the installation
+* Confirm the installation in Command Prompt
+* In Command Prompt type git --version and press enter to verify the installation
 
 <img src="https://github.com/user-attachments/assets/bf585822-2b62-4527-98fa-748fee5fc50d" alt="drawing" width="800" />
 
