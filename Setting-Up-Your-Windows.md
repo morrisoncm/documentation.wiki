@@ -1,8 +1,9 @@
+### Overview
+* This section provides a comprehensive guide to setting up a Windows development environment for Java, Spring Boot, React, Gradle, and Node.js. We'll cover installations and configurations using command-line tools, as well as popular Integrated Development Environments (IDEs) like Eclipse, Visual Studio Code, and IntelliJ.
+
 ### Download And Install Java
 
-* Java: A high-level, object-oriented programming language known for its "write once, run anywhere" capability, meaning compiled Java code can run on any
-platform that supports Java without needing recompilation.
-* JDK (Java Development Kit): A software development kit that provides all the tools necessary to write, compile, debug, and run Java applications. It includes the JRE (Java Runtime Environment), a compiler (javac), and other development tools.
+* We will setup the JDK (Java Development Kit): A software development kit that provides all the tools necessary to write, compile, debug, and run Java applications. It includes the JRE (Java Runtime Environment), a compiler (javac), and other development tools.
 * Download the Windows 64-bit zip in Chrome by click the link [openJDK](https://jdk.java.net/archive/)
 * Click the link to download directly [openJDK windows 64-bit zip](https://download.java.net/java/GA/jdk22.0.2/c9ecb94cd31b495da20a27d4581645e8/9/GPL/openjdk-22.0.2_windows-x64_bin.zip)
 
