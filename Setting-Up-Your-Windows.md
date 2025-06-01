@@ -239,6 +239,9 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 
 ### Download And Install NPM and Node
+
+* Node.js is a JavaScript runtime environment that allows you to execute JavaScript code outside of a web browser, typically for building server-side applications and command-line tools. 
+* npm (Node Package Manager) is the default package manager for Node.js, used to find, install, manage, and share reusable JavaScript code packages and dependencies.
 * In your browser enter the following URL https://nodejs.org/en/download
 * Click the Windows Installer (.msi) button
 
