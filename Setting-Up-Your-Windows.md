@@ -264,9 +264,11 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 * Enter the following URL in your browser https://git-scm.com/download/win to begin
 
-<img src="https://github.com/user-attachments/assets/8b4f3660-b627-4805-9c30-abffee310a0d" alt="drawing" width="800" />
+<img src="https://github.com/user-attachments/assets/fbc76389-be08-4515-a2f1-22fc6f1850d5" alt="drawing" width="800" />
 
 * Once the download is complete, locate the .exe file (e.g., ) and double-click it to start the installation wizard
+
+<img src="https://github.com/user-attachments/assets/9bf0722c-c589-4c7e-b321-1d680609995f" alt="drawing" width="800" />
 
 ### Official Documentation
 
