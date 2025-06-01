@@ -56,6 +56,8 @@
 
 ### Download And Install Gradle
 
+* Gradle is an open-source build automation tool used for multi-language software development. 
+* It automates tasks like compiling code, running tests, packaging applications (e.g., into JAR or WAR files), and deploying them.
 * Click the link and download [Gradle v8.8](https://gradle.org/releases/) and click the binary only link
 * Clink the link to download directly [Gradle v8.8 binary only](https://gradle.org/next-steps/?version=8.8&format=bin)
 
