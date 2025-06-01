@@ -262,10 +262,11 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 ### Download Git For Windows
 
-* Enter the following URL in your browser https://git-scm.com/download/win
+* Enter the following URL in your browser https://git-scm.com/download/win to begin
 
-2. Run the Installer
-Once the download is complete, locate the .exe file (e.g., ) and double-click it to start the installation wizard
+<img src="https://github.com/user-attachments/assets/8b4f3660-b627-4805-9c30-abffee310a0d" alt="drawing" width="800" />
+
+* Once the download is complete, locate the .exe file (e.g., ) and double-click it to start the installation wizard
 
 ### Official Documentation
 
