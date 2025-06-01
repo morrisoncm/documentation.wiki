@@ -309,6 +309,7 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 ### Official Documentation
 
 * [GitHub Account Setup](https://docs.github.com/en/get-started/onboarding/getting-started-with-your-github-account)
+* [GitHub Quick Start Repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
 * [OpenJDK Downloads](https://jdk.java.net/archive/)
 * [OpenJDK Install](https://openjdk.org/install/)
 * [Gradle Install](https://gradle.org/install/)
