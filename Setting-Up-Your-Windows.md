@@ -27,14 +27,14 @@
 
 * Click on the new button on the pop-up dialog
 * Add the variable name `JAVA_HOME`
-* Add the variable value `C:\Users\morri\jdk-22.0.1`
+* Add the variable value, please replace with your path to the JDK home directory `C:\Users\morri\jdk-22.0.1`
 * This is the base folder it contains the bin
 
 <img src="https://github.com/user-attachments/assets/461356ed-f1de-4c72-a5dc-f4c4ef09ba4f" alt="drawing" width="800" />
 
 * Select the `path` variable
 * Click the Edit button
-* Add the variable value `C:\Users\morri\jdk-22.0.1\bin`
+* Add the variable value, please replace with your path to the bin `C:\Users\morri\jdk-22.0.1\bin`
 * It is important we add the bin folder
 
 <img src="https://github.com/user-attachments/assets/2b945c38-1494-43b2-b2df-f5cde1e5e0f0" alt="drawing" width="800" />
@@ -306,15 +306,14 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/9996963e-641b-4a37-bc50-db80c82296a3" alt="drawing" width="800" />
 
-
-
 ### Official Documentation
 
-* [GitHub](https://docs.github.com/en/get-started)
-* [OpenJDK](https://openjdk.org/install/)
-* [Spring Topical Guides](https://spring.io/guides#topical-guides)
-* [Gradle](https://gradle.org/install/)
+* [GitHub Account Setup](https://docs.github.com/en/get-started/onboarding/getting-started-with-your-github-account)
+* [OpenJDK Downloads](https://jdk.java.net/archive/)
+* [OpenJDK Install](https://openjdk.org/install/)
+* [Gradle Install](https://gradle.org/install/)
 * [Gradle Guildes](https://gradle.org/guides/)
-* [MVN Repositories](https://mvnrepository.com/)
+* [Spring Topical Guides](https://spring.io/guides#topical-guides)
 * [Node Documentation](https://nodejs.org/docs/latest/api/)
 * [PostmanAPI](https://community.postman.com/t/postman-api-testing-tutorial-for-beginner/64511)
+* [MVN Repositories](https://mvnrepository.com/)
