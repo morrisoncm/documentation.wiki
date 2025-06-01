@@ -227,12 +227,11 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 <img src="https://github.com/user-attachments/assets/70e591a9-aa4f-45d1-a239-5a4a17696268" alt="drawing" width="800" />
 
 * Open PowerShell or Command Prompt and run the following command, to run and install Lombok
-* In type Download and press Enter
-* In PowerShell or Command Prompt type java -jar lombok.jar to run the jar
+* In PowerShell or Command Prompt type java -jar lombok.jar to start the installation wizard
 
 <img src="https://github.com/user-attachments/assets/a18b0a8c-dac7-45f8-a874-55ebb68f5e6d" alt="drawing" width="800" />
 
-* The pop-up is shown in the screenshot below
+* The installation wizard is shown in the screenshot below
 * Follow the instructions for installing lombok for Eclipse by clicking the Install/Update button
 
 <img src="https://github.com/user-attachments/assets/2a2c9c44-7121-4b59-b7cd-04446cdefbf0" alt="drawing" width="800" />
@@ -250,7 +249,7 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 * Open the Downloads folder and double click the downloaded node file
 <img src="https://github.com/user-attachments/assets/62be6177-29d7-436b-a4cc-6a7d6395886a" alt="drawing" width="800" />
 
-* Follow the instructions in the pop-up
+* Follow the instructions in the installation wizard
 * Click the next button to install node
 
 <img src="https://github.com/user-attachments/assets/7e5c901f-d27d-4b5e-8af7-0873cb054751" alt="drawing" width="800" />
@@ -261,7 +260,12 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/2b462cbd-18d8-4176-898e-2784a53ad78a" alt="drawing" width="800" />
 
+### Download Git For Windows
 
+* Enter the following URL in your browser https://git-scm.com/download/win
+
+2. Run the Installer
+Once the download is complete, locate the .exe file (e.g., ) and double-click it to start the installation wizard
 
 ### Official Documentation
 
