@@ -3,7 +3,8 @@
 
 ### Download And Install Java
 
-* We will setup the JDK (Java Development Kit): A software development kit that provides all the tools necessary to write, compile, debug, and run Java applications. It includes the JRE (Java Runtime Environment), a compiler (javac), and other development tools.
+* We will setup the JDK (Java Development Kit): A software development kit that provides all the tools necessary to write, compile, debug, and run Java applications. 
+* It includes the JRE (Java Runtime Environment), a compiler (javac), and other development tools.
 * Download the Windows 64-bit zip in Chrome by click the link [openJDK](https://jdk.java.net/archive/)
 * Click the link to download directly [openJDK windows 64-bit zip](https://download.java.net/java/GA/jdk22.0.2/c9ecb94cd31b495da20a27d4581645e8/9/GPL/openjdk-22.0.2_windows-x64_bin.zip)
 
