@@ -280,7 +280,18 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/bf585822-2b62-4527-98fa-748fee5fc50d" alt="drawing" width="800" />
 
+### Download And Install Postman
 
+* Postman is a software application used for API (Application Programming Interface) development, testing, and documentation.
+* Enter the following URL in your browser https://www.postman.com/downloads/
+* On the download page, locate the "Windows (64-bit)" download option and click on it. 
+
+<img src="https://github.com/user-attachments/assets/15e3c40b-3eef-465d-9f3a-4e26a3a7d5a8" alt="drawing" width="800" />
+
+* In your Downloads folder double and follow the instructions in the installation wizard
+* This will automatically install postman
+
+<img src="https://github.com/user-attachments/assets/fe0bfa4e-a50b-45bd-abe3-a79f082125c6" alt="drawing" width="800" />
 
 ### Official Documentation
 
