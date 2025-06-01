@@ -165,6 +165,7 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 ### Download And Install Eclipse
 
+* Eclipse is a widely used, open-source IDE primarily for Java development, providing tools for coding, compiling, debugging, and managing software projects.
 * In your browser enter the following URL https://www.eclipse.org/downloads/packages/installer
 * Click the link Windows x86_64 to go to the download page for Windows x86_64
 
@@ -193,6 +194,8 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 <img src="https://github.com/user-attachments/assets/9cbe279e-ded5-427f-8cda-83bbaef462fc" alt="drawing" width="800" />
 
 ### Download And Install Intellij
+
+*  IntelliJ IDEA is a powerful and intelligent IDE primarily used for Java and Kotlin development, offering advanced features like smart code completion, refactoring, and debugging to enhance developer productivity across various programming languages and frameworks.
 * In your browser enter the following URL https://www.jetbrains.com/idea/download/?section=windows
 * Select your operating system and click
  
@@ -216,6 +219,8 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 <img src="https://github.com/user-attachments/assets/cfd45154-7570-4803-92dc-979ce5cc88e1" alt="drawing" width="800" />
 
 ### Download And Install Lombok
+
+*  Lombok is a Java library that uses annotations to automatically generate common, repetitive code such as getters, setters, constructors, equals(), hashCode(), and toString() methods during compilation, leading to cleaner and more concise source code.
 * In your browser enter the following URL https://projectlombok.org/download
 * Click the Download button
 
