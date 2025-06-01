@@ -274,6 +274,12 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/9990fc8c-0b02-47d2-9963-7d33f0a73ac9" alt="drawing" width="800" />
 
+* Open Command Prompt and type git --version and press enter to verify the installation
+
+<img src="https://github.com/user-attachments/assets/bf585822-2b62-4527-98fa-748fee5fc50d" alt="drawing" width="800" />
+
+
+
 ### Official Documentation
 
 * [GitHub](https://docs.github.com/en/get-started)
