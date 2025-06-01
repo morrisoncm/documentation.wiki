@@ -270,6 +270,10 @@ Enter selection (default: JUnit Jupiter) [1..4] 4
 
 <img src="https://github.com/user-attachments/assets/9bf0722c-c589-4c7e-b321-1d680609995f" alt="drawing" width="800" />
 
+* Click the next button in the installation wizard to finish the setup
+
+<img src="https://github.com/user-attachments/assets/9990fc8c-0b02-47d2-9963-7d33f0a73ac9" alt="drawing" width="800" />
+
 ### Official Documentation
 
 * [GitHub](https://docs.github.com/en/get-started)
